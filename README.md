@@ -31,3 +31,4 @@ A list of Logitech devices and the USB receivers they are compatible with, someh
 | --- | --- | --- | --- | --- | --- | --- |
 | K295 | Y-R0042 | C-U0008 | Yes | Connect | No | No |
 | K375s | Y-R0061 | C-U0007 | | Yes | Yes | Yes |
+| K750 | Y-R0018 | C-U0007 | | | Yes | No |
